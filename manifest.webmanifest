@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Pixiemon: Pixel Idle RPG",
+  "short_name": "Pixiemon",
+  "description": "Train your hero, explore dungeons, hatch Pixiemons and unlock talents.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#13101c",
+  "theme_color": "#13101c",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

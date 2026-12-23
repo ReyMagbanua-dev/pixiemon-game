@@ -23,7 +23,7 @@ collect equipment, and hatch magical companions.
 
 Play directly in your browser:
 
-https://YOUR-USERNAME.github.io/pixiemon-game/
+https://reymagbanua-dev.github.io/pixiemon-game/
 
 ## 📲 Install on iPhone
 
